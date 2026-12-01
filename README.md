@@ -2,45 +2,87 @@
 
 ### Web Developer | Computer Science Student
 
-I'm a web developer based in Blantyre, Malawi, currently studying Computer Science at DMI–St John the Baptist University.
+I'm a Web Developer based in Blantyre, Malawi, currently pursuing Computer Science at DMI–St John the Baptist University.
 
-I enjoy building responsive websites and practical web experiences that help businesses establish and improve their online presence. I learn by building projects, exploring new technologies, and continuously improving my development skills.
+I build responsive websites and practical digital experiences that help businesses establish a strong online presence. I enjoy turning ideas into functional web solutions, learning through hands-on development, and continuously improving my technical skills.
 
-I'm currently open to **web development internships, software development opportunities, and freelance projects.**
+I'm currently open to **web development internships, junior software development opportunities, and freelance projects.**
+
+---
 
 ### 🛠️ Technologies & Tools
 
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Other:** TypeScript, WordPress
-- **Development Tools:** Git, GitHub, VS Code, npm
-- **Deployment:** Vercel
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- React
+
+**Other Technologies**
+- TypeScript
+- WordPress
+
+**Development Tools**
+- Git
+- GitHub
+- VS Code
+- npm
+
+**Deployment**
+- Vercel
+
+---
 
 ### 🚀 Featured Projects
 
-**MIZU Industrial**  
-A business website showcasing cooking solutions, biomass briquettes, and industrial fabrication services.  
-[Live Website](https://mizu-cooking-solutions.vercel.app/)
+#### 1. MIZU Industrial
 
-**KESO Cleaning Services**  
-A service-business website presenting cleaning, catering, and event decoration services.  
-[Live Website](https://kesomw.vercel.app/)
+A business website showcasing cooking solutions, biomass briquettes, and industrial fabrication services.
 
-**SplashWay Car Wash**  
-A website showcasing car wash services, membership packages, and booking information.  
-[Live Website](https://sparkle-shine-wash.vercel.app/)
+- 🌐 [Live Website](https://mizu-cooking-solutions.vercel.app/)
 
- ### Currently
+#### 2. KESO Cleaning Services
 
-- Strengthening my frontend and software development skills.
-- Building practical web development projects.
-- Learning through hands-on development.
-- Looking for opportunities to grow as a developer.
+A service-business website presenting residential and corporate cleaning, catering, and event decoration services.
 
-### 🤝 Connect With Me
+- 🌐 [Live Website](https://kesomw.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/wmlauzi/keso.mw)
 
-- **Portfolio:** [Mlauzi.vercel.app](https://wanangwamlauzi.vercel.app/)
-- **LinkedIn:** [Wanangwa Mlauzi](https://linkedin.com/in/wanangwamlauzi)
-- **Email:** [wbmlauzi@gmail.com](mailto:wbmlauzi@gmail.com)
+#### 3. SplashWay Car Wash
+
+A website showcasing car wash services, membership packages, and booking information.
+
+- 🌐 [Live Website](https://sparkle-shine-wash.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/wmlauzi/sparkle-shine-wash)
+
+---
+
+### 🌱 What I'm Working On
+
+- Improving my frontend development and software engineering skills.
+- Building practical projects with modern web technologies.
+- Strengthening my understanding of application development.
+- Preparing for professional software development opportunities.
+
+---
+
+### 🎯 Professional Interests
+
+- Frontend Development
+- Web Development
+- Software Engineering
+- Responsive Web Design
+- Business Website Development
+- WordPress Development
+
+---
+
+### 🤝 Let's Connect
+
+- 🌐 **Portfolio:** [wanangwamlauzi.vercel.app](https://wanangwamlauzi.vercel.app/)
+- 💼 **LinkedIn:** [Wanangwa Mlauzi](https://linkedin.com/in/wanangwamlauzi)
+- 📧 **Email:** [wbmlauzi@gmail.com](mailto:wbmlauzi@gmail.com)
+- 📍 **Location:** Blantyre, Malawi
 
 ---
 
