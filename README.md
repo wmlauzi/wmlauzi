@@ -38,7 +38,7 @@ A website showcasing car wash services, membership packages, and booking informa
 
 ### 🤝 Connect With Me
 
-- **Portfolio:** [wanangwamlauzi.vercel.app](https://wanangwamlauzi.vercel.app/)
+- **Portfolio:** [Mlauzi.vercel.app](https://wanangwamlauzi.vercel.app/)
 - **LinkedIn:** [Wanangwa Mlauzi](https://linkedin.com/in/wanangwamlauzi)
 - **Email:** [wbmlauzi@gmail.com](mailto:wbmlauzi@gmail.com)
 
